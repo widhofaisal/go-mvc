@@ -1,6 +1,6 @@
 module golang-echo-gorm
 
-go 1.20
+go 1.25.0
 
 require gorm.io/gorm v1.25.0
 
@@ -14,7 +14,7 @@ require (
 	golang.org/x/crypto v0.6.0 // indirect
 	golang.org/x/net v0.7.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 require (
